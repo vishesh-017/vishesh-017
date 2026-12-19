@@ -45,6 +45,8 @@
 <p align="center">
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=vishesh-017&theme=dark&hide_border=true" alt="GitHub Streak" /></a>
 </p>  -->
+## 🔥 GitHub Streak
+[![GitHub Streak](https://streak-stats.demolab.com?user=vishesh-017&theme=dark)](https://git.io/streak-stats)
 
 ## 📊 GitHub Stats:
 ![](https://github-stats-extended.vercel.app/api?username=vishesh-017&rank_icon=percentile&show=reviews&show_icons=true&include_all_commits=true&theme=dark) 
